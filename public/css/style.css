@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400..900&family=Henny+Penny&family=IM+Fell+English:ital@0;1&family=Londrina+Shadow&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Unkempt:wght@400;700&display=swap');
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-color: rgb(246, 237, 227);
+    color: rgb(43, 43, 56);
+
+    font-family: "Old Standard TT", system-ui;
+}
+
+#nav{
+    background-color: rgb(43, 43, 56);
+    width: 12%;
+    height: 100%;
+
+    top: 0;
+    margin-right: 1%;
+
+    padding: 1%;
+
+    box-sizing: border-box;
+
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+#nav a, #nav p {
+    text-decoration: none;
+    color: rgb(246, 237, 227);
+
+    padding: 5%;
+
+    margin: 5%;
+}
+#nav p{
+    font-size: 1.5rem;
+}
+#nav a {
+    border: 0.05rem solid rgb(246, 237, 227) ;
+    border-radius: 1rem;
+    box-shadow: 0 0.03rem  rgba(78, 78, 91, 0.667);
+}
+
+.nav-up, .nav-down{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    width: 100%;
+}
+
+
+.content{
+    margin: 1%;
+    margin-left: 13%;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+.content h1{
+    font-size: 3rem;
+}
+
+form {
+    margin: 5%;
+    width: 45%;
+
+    font-size: 1.2rem;
+}
+.form-group{
+    margin: 1.2rem;
+
+    display: flex;
+    justify-items: center;
+    flex-direction: column;
+
+    text-align: left;
+}
+#form-check{
+    display: flex;
+    justify-items: center;
+    flex-direction: row;
+
+    align-items: center;
+
+    width: 25%;
+}
+.form-group input, .form-group textarea{
+    font-family: "Old Standard TT", system-ui;
+
+    border-radius: 1rem;
+    border: 0.05rem solid rgb(78, 78, 91) ;
+
+    padding: 1%;
+    width: 100%;
+}
+button{
+    font-family: "Old Standard TT", system-ui;
+
+    background-color: rgb(78, 78, 91);
+    border: none;
+    border-radius: 1rem;
+
+    color: rgb(246, 237, 227);
+
+    width: 5rem;
+
+    padding: 1%;
+
+    font-size: 1rem;
+}
+.cards-container{
+    width: 65%;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    gap: 1rem;
+}
+.card{
+    border-radius: 1rem;
+    border: 0.006rem solid rgb(78, 78, 91) ;
+
+    padding: 2%;
+    width: 30%;
+    height: 17rem;
+
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+.card-text{
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+
+    height: 85%;
+} 
+.title{
+    text-align: center;
+    font-weight: 600;
+
+    font-size: 1.5rem;
+}
+.body{
+    text-align: left;
+
+    font-size: 1rem;
+
+}
+.card-body{
+    display: flex;
+    justify-content: center;
+
+    margin-top: 2%;
+}
+#delete{
+    background-color: rgb(182, 46, 46);
+    padding: 3%;
+}
+#edit{
+    padding: 3%;
+}
+

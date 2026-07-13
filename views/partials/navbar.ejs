@@ -1,0 +1,30 @@
+<!-- <nav>
+
+</nav> -->
+
+<div id="nav">
+    
+    <% if (user){ %>
+        <div class="nav-up">
+            <p>🏠︎ <%= user.username %></p>
+            <a href="/">Home</a>
+            <a href="/enteries">All Enteries</a>
+            <a href="/enteries/my-enteries">My Enteries</a>
+            <a href="/enteries/new">New Entery</a>
+        </div>
+        <div class="nav-down">
+             <a href="/auth/sign-out">Logout</a>
+        </div>
+    <% } else{ %>
+        <div class="nav-up">
+            <p>🏠︎</p>
+            <a href="/">Home</a>
+            <a href="/enteries">All Enteries</a>
+        </div>
+        <div class="nav-down">
+            <a href="/auth/sign-up">Sign up</a>
+            <a href="/auth/sign-in">Login</a>
+        </div>
+    <% } %>
+
+</div>

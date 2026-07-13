@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Enteries</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('../partials/navbar') %>
+    
+    <div class="content">
+        <h1>My Enteries</h1>
+
+        <div class="cards-container">
+            <% allEnteries.forEach( entery => { %> 
+                <div class="card">
+                    <div class="card-text">
+                        <p class="title"><%= entery.title %></p>
+                        <p class="body"><%= entery.entryBody %></p>
+                    </div>
+                    <div class="card-body">
+                        <form action="/enteries/my-enteries/<%= entery._id %>?_method=DELETE" method="POST">
+                            <button type="submit" id="delete">Delete</button>
+                        </form>
+
+                        <form action="/enteries/my-enteries/<%= entery._id %>/edit" method="GET">
+                            <button type="submit" id="edit">Edit</button>
+                        </form>
+                    </div>
+                </div>
+            <% })%>
+        </div>
+
+    </div>
+</body>
+</html>
